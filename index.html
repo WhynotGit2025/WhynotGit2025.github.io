@@ -77,14 +77,12 @@
           <p class="eyebrow lang-zh" hidden>你好，我是梅一樊。</p>
           <div class="lang-en prose intro-copy">
             <p>I am a second-year M.S. student at the Media Analytics &amp; Computing Laboratory (MAC), Institute of Artificial Intelligence, Xiamen University, advised by Prof. Liujuan Cao and Prof. Rongrong Ji. My research focuses on <strong>multimodal large models</strong>, <strong>multimodal reasoning</strong>, and <strong>AI for Sports</strong>.</p>
-            <p>My work asks three concrete questions: how multimodal models ground language in visual evidence, how they integrate evidence across space and time, and whether their reasoning truly supports the final answer. I am especially interested in distinguishing genuine understanding from shortcut learning, then using these findings to improve data construction, training objectives, and evaluation.</p>
-            <p>This matters because a plausible answer is not necessarily a reliable one. In real-world systems, we should be able to trace a prediction back to the evidence that produced it—and know when the model is uncertain or wrong. Sports offers a rigorous testbed: a tennis rally is a causal sequence of intentions, actions, and consequences, so understanding it requires a model to move from pixels to evidence and from evidence to decisions.</p>
+            <p>My work centers on <strong>model understanding</strong>: not only whether a multimodal model gives the right answer, but what visual evidence it uses, how it combines information across space and time, and whether its reasoning actually supports the prediction. I study these questions through model-behavior analysis, controlled evaluation, and failure-case diagnosis, with particular attention to grounding errors and shortcut learning. The goal is to translate what we learn about a model into better data, training objectives, and evaluation protocols. Sports provides a useful testbed—a tennis rally links intentions, actions, and outcomes, requiring a model to move from pixels to evidence and from evidence to decisions.</p>
             <p>Guided by the idea of cultivating both mind and body, I actively train in tennis and fitness while exploring how AI can create real value for athletes and sports media. I hope to build models whose decisions are not only accurate, but also understandable and useful to people. Feel free to reach out if you share these interests.</p>
           </div>
           <div class="lang-zh prose intro-copy" hidden>
             <p>我是厦门大学人工智能研究院媒体分析与计算实验室（MAC）的二年级硕士生，师从曹刘娟教授与纪嵘荣教授，研究方向聚焦于<strong>多模态大模型</strong>、<strong>多模态推理</strong>与 <strong>AI for Sports</strong>。</p>
-            <p>我的工作围绕三个具体问题展开：多模态模型如何把语言落到视觉证据上、如何在空间与时间上整合证据，以及推理过程是否真正支撑最终答案。我尤其关注如何区分真实理解与捷径学习，并据此改进数据构建、训练目标和评测方式。</p>
-            <p>这件事很重要，因为看似合理的答案并不一定可靠。面向真实应用，我们需要能够把预测追溯到产生它的证据，也需要知道模型何时不确定、何时出错。体育为此提供了严格的试验场：一段网球回合是一条由意图、动作和结果构成的因果序列，理解它要求模型从像素走向证据，再从证据走向决策。</p>
+            <p>我的主要工作围绕<strong>模型理解</strong>展开：不只关心多模态模型是否答对，也希望弄清它使用了哪些视觉证据、如何在时空范围内组织信息，以及推理过程是否真正支撑最终预测。我通过模型行为分析、可控评测和失败案例诊断研究这些问题，尤其关注视觉证据定位偏差与捷径学习，再将对模型的认识反馈到数据、训练目标和评测协议中。体育是一个很好的试验场：一段网球回合将意图、动作和结果串联起来，要理解它，模型必须从像素中找到证据，再用证据支撑决策。</p>
             <p>秉持“文明其精神，野蛮其体魄”的理念，我正积极投入网球与健身训练，同时探索 AI 如何为运动员与体育内容创造真正的价值。我希望构建的模型不仅更准确，其决策也更容易被人理解和使用。欢迎有相同兴趣的伙伴随时与我交流。</p>
           </div>
         </section>
@@ -100,6 +98,7 @@
 
           <ol class="news-list">
             <li class="featured-news"><time datetime="2026-12">2026.12</time><p class="lang-en"><a href="https://whynotgit2025.github.io/TennisVAR/" target="_blank" rel="noreferrer">TennisVAR</a> 🎾 was accepted by AAAI 2027.</p><p class="lang-zh" hidden><a href="https://whynotgit2025.github.io/TennisVAR/" target="_blank" rel="noreferrer">TennisVAR</a> 🎾 被 AAAI 2027 录用。</p></li>
+            <li><time datetime="2026-10">2026.10</time><p class="lang-en">Received the Outstanding Student honor from Xiamen University.</p><p class="lang-zh" hidden>荣获厦门大学三好学生。</p></li>
             <li><time datetime="2026-08">2026.08</time><p class="lang-en">Released <a href="https://whynotgit2025.github.io/TennisVAR/" target="_blank" rel="noreferrer">TennisVAR</a> — come explore stroke-evidence-grounded tactical reasoning with us.</p><p class="lang-zh" hidden>发布 <a href="https://whynotgit2025.github.io/TennisVAR/" target="_blank" rel="noreferrer">TennisVAR</a>，一起来探索基于击球证据的网球战术推理。</p></li>
             <li><time datetime="2026-06">2026.06</time><p class="lang-en"><a href="https://github.com/XIEFOX/PixDLM" target="_blank" rel="noreferrer">PixDLM</a> was named a CVPR 2026 Compute Transparency Champion.</p><p class="lang-zh" hidden><a href="https://github.com/XIEFOX/PixDLM" target="_blank" rel="noreferrer">PixDLM</a> 获评 CVPR 2026 Compute Transparency Champion。</p></li>
             <li><time datetime="2026-04">2026.04</time><p class="lang-en">PixDLM was accepted by CVPR 2026 and selected as a Highlight paper.</p><p class="lang-zh" hidden>PixDLM 被 CVPR 2026 接收并入选 Highlight 论文。</p></li>
@@ -215,7 +214,12 @@
           <div class="timeline">
             <article class="timeline-item">
               <div class="timeline-date">2026.06 — Present</div>
-              <div><h3><span class="lang-en">Multimodal Algorithm Intern</span><span class="lang-zh" hidden>多模态算法实习生</span></h3><p>Meitu · MTLAB</p><p class="lang-en">Training vision-language models on a thousand-GPU-scale cluster, with a focus on large-scale distributed training, stability and efficiency optimization, and analyzing model behavior and capability boundaries during multimodal representation learning, alignment, and reasoning.</p><p class="lang-zh" hidden>面向千卡规模算力集群开展视觉语言模型训练，重点负责大规模分布式训练、训练稳定性与效率优化，并持续分析模型在多模态表征、对齐与推理过程中的行为及能力边界。</p></div>
+              <div>
+                <h3><span class="lang-en">Multimodal Algorithm Intern</span><span class="lang-zh" hidden>多模态算法实习生</span></h3>
+                <p>Meitu · MTLAB</p>
+                <p class="lang-en">Build multimodal training examples by pairing visual inputs with task instructions and reference responses, then filter the examples, standardize instruction templates, and set the data mixture across tasks. Run supervised fine-tuning (SFT) for vision-language models on a thousand-GPU-scale cluster, manage checkpoints, troubleshoot training instability, and optimize throughput and GPU memory use. Evaluate visual grounding, vision–language alignment, and reasoning, then use failure cases to refine the data mixture and training configuration.</p>
+                <p class="lang-zh" hidden>将视觉输入、任务指令和参考回答配对，筛选样本、统一指令模板，并设置各任务的数据配比。在千卡规模集群上开展视觉语言模型的监督微调（SFT），管理检查点、排查训练稳定性问题，并优化吞吐和显存占用。通过自动化评测分析模型的视觉证据定位、跨模态对齐和推理表现，再根据失败案例调整数据配比与训练配置。</p>
+              </div>
             </article>
             <article class="timeline-item">
               <div class="timeline-date">2025.09 — Present</div>
@@ -223,7 +227,12 @@
             </article>
             <article class="timeline-item">
               <div class="timeline-date">2024.10 — 2025.05</div>
-              <div><h3><span class="lang-en">Large Language Model Algorithm Intern</span><span class="lang-zh" hidden>大模型算法实习生</span></h3><p>Baidu</p><p class="lang-en">Large language model fine-tuning and application development.</p><p class="lang-zh" hidden>从事大语言模型微调与应用开发。</p></div>
+              <div>
+                <h3><span class="lang-en">Large Language Model Algorithm Intern</span><span class="lang-zh" hidden>大模型算法实习生</span></h3>
+                <p>Baidu</p>
+                <p class="lang-en">Translated downstream requirements into instruction–response examples, filtered the samples, standardized input and output formats, and built a task-specific evaluation set. Ran supervised fine-tuning (SFT) experiments to improve instruction following and output format compliance, compared training configurations on the evaluation set, and validated the fine-tuned model in downstream applications. Used error analysis to refine the instruction data and fine-tuning configuration.</p>
+                <p class="lang-zh" hidden>根据下游任务需求构建指令与参考回答，筛选样本、统一输入输出格式，并建立任务评测集。通过监督微调（SFT）提升模型对任务指令和输出格式的遵循程度，用评测集对比不同训练配置，并在下游应用中验证微调效果。根据错误分析迭代指令数据和微调配置。</p>
+              </div>
             </article>
             <article class="timeline-item">
               <div class="timeline-date">2021.09 — 2025.06</div>
