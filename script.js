@@ -30,6 +30,27 @@
   applyLanguage(initialLanguage, false);
   toggle.addEventListener('click', () => applyLanguage(root.dataset.lang === 'zh' ? 'en' : 'zh', true));
 
+  const orbit = document.querySelector('.orbit');
+  const motionButton = document.querySelector('.motion-toggle');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function setMotion(playing) {
+    if (playing && !orbit.hasAttribute('src')) orbit.src = orbit.dataset.src;
+    orbit.hidden = !playing;
+    motionButton.classList.toggle('playing', playing);
+    motionButton.querySelector('.lang-en').textContent = playing ? 'Pause animation' : 'Play animation';
+    motionButton.querySelector('.lang-zh').textContent = playing ? '暂停动画' : '播放动画';
+  }
+
+  orbit.addEventListener('error', () => {
+    orbit.hidden = true;
+    motionButton.hidden = true;
+  });
+  motionButton.hidden = false;
+  motionButton.addEventListener('click', () => setMotion(orbit.hidden));
+  reducedMotion.addEventListener('change', () => setMotion(!reducedMotion.matches));
+  setMotion(!reducedMotion.matches);
+
   function closeMenu() {
     siteHeader.classList.remove('menu-open');
     menuToggle.setAttribute('aria-expanded', 'false');
